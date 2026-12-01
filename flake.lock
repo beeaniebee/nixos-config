@@ -9,11 +9,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796066434,
-        "narHash": "sha256-7/xzjb9WnzekmVXVKw3RR8LORpqh1EX08QWA6Y/QbJo=",
+        "lastModified": 1796116077,
+        "narHash": "sha256-4ODMWJT6n1LmVsFCaXDsKnY5s2pttSh6OLFGB/hBDiM=",
         "owner": "opengamingcollective",
         "repo": "cardwire",
-        "rev": "a3134e2aa75cb337020853825fea6852fba251ab",
+        "rev": "2e5fba15f727f6e1a4bf0c35759ffdd1b8007f7c",
         "type": "github"
       },
       "original": {
@@ -29,11 +29,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795767995,
-        "narHash": "sha256-ttivMJX0RaqFVnq08hWVlxAZA3wFN/1MA1ryrm3MwzA=",
+        "lastModified": 1796115510,
+        "narHash": "sha256-Gqh1WHCFPExWbKiT45sMaurf/CB5qglzhrKufqkl+jk=",
         "owner": "catppuccin",
         "repo": "nix",
-        "rev": "52d3e4d6acd366265fdb19e64c660b40c5ba4ee4",
+        "rev": "0a5b8d17532c17b5fad342bd2834584ed46889fc",
         "type": "github"
       },
       "original": {
