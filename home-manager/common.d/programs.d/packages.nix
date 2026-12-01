@@ -4,6 +4,7 @@
     kdePackages.kate
     #cura
     #vscode
+    bambu-studio
     qalculate-qt
     #octaveFull
     #octavePackages.symbolic
