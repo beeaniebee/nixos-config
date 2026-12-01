@@ -24,9 +24,14 @@
         url = "github:opengamingcollective/cardwire";
         inputs.nixpkgs.follows = "nixpkgs";
     };
+    forticlient-nixos.url = "github:beeaniebee/forticlient-nixos";
+    paperwm = {
+      url = "github:paperwm/PaperWM/release";
+      flake = false;
+    };
   };
 
-  outputs = { self, nixpkgs, zen-browser, lanzaboote, home-manager, opencode, catppuccin, ... } @ inputs: {
+  outputs = { self, nixpkgs, zen-browser, lanzaboote, home-manager, opencode, catppuccin, forticlient-nixos, ... } @ inputs: {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       specialArgs = { inherit inputs; };
@@ -34,7 +39,15 @@
         ./nixos/configuration.nix
         catppuccin.nixosModules.catppuccin
         lanzaboote.nixosModules.lanzaboote
-        { nixpkgs.overlays = [ opencode.overlays.default ]; }
+        forticlient-nixos.nixosModules.forticlient
+        { nixpkgs.overlays = [
+          opencode.overlays.default
+          (final: prev: {
+            gnomeExtensions = prev.gnomeExtensions // {
+              paperwm = final.callPackage "${inputs.paperwm}/default.nix" { };
+            };
+          })
+        ]; }
 
         home-manager.nixosModules.home-manager {
           home-manager.useGlobalPkgs = true;

@@ -11,5 +11,6 @@
     ./services.d/cosmic.nix
     ./services.d/gnome.nix
     ./services.d/graphics.nix
+    ./services.d/forticlient.nix
   ];
 }
